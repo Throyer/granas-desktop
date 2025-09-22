@@ -1,0 +1,5 @@
+.maven/.m2/
+.maven/repository/
+target/
+database/
+granas.db
